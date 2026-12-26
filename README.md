@@ -21,11 +21,6 @@ Eigener GUID-Bereich: 2104701000–2104701999.
 - GUIDs 2104701121–2104701131, 9 iMYA-Regler, mehrspielertauglich
 - Status: Spieltest läuft
 
-### PR Depots Hessen 100k (Version 1.0.0)
-- Wasser- und Land-Depot mit je 100.000 Lagerkapazität, max. 3 pro Insel
-- GUIDs 2104701101–2104701111
-- Status: gebaut, Spieltest offen
-
 ### Das Depot (Version 1.0.8)
 - Wasser- und Land-Depot, je 100.000 Kapazität, GUIDs wie PR Depots Marine
 - Status: im Test (nicht gleichzeitig mit PR Depots Marine verwenden, gleiche GUIDs)
