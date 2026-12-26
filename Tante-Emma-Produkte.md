@@ -4,7 +4,7 @@ Die vollständige Produktliste der Spezialistin **Tante Emma (Alte Welt)**, Vers
 Sie wirkt in der Handelskammer auf alle 465 Produkte unten, inklusive Mod-Waren.
 GUID-Bereich der Mod: eigene GUID 2104701801. Stand: 26.12.2026.
 
-Hinweis: 449 der 465 Einträge sind namentlich belegt. 8 weitere GUIDs wurden am 26.12.2026 in Peters eigener assets.xml (data33.rda) aufgelöst: Es sind Arktis-Quest-Objekte, ein Wildtier, Quests, ein Text und eine Insel, keine Waren. Offen bleiben 8 GUIDs (1010212, 114360, 114363, 114366, 114372, 114374, 114379, 114380), die in der data33-assets.xml nicht als Asset definiert sind.
+Hinweis: 449 der 465 Einträge sind namentlich belegt. 8 weitere GUIDs wurden am 26.12.2026 in Peters eigener assets.xml (data33.rda) aufgelöst: Es sind Arktis-Quest-Objekte, ein Wildtier, Quests, ein Text und eine Insel, keine Waren. Die letzten 8 GUIDs (1010212, 114360, 114363, 114366, 114372, 114374, 114379, 114380) existieren im aktuellen Spielstand gar nicht: Die Vollsuche in der kompletten assets.xml fand sie nirgends (einziger 114380-Treffer war Teil einer Audio-ID). In Emmas Effektliste sind sie wirkungslos.
 
 | Nr. | Produkt | GUID |
 |---|---|---|
@@ -28,7 +28,7 @@ Hinweis: 449 der 465 Einträge sind namentlich belegt. 8 weitere GUIDs wurden am
 | 18 | Mod-Ware | 1010209 |
 | 19 | Mod-Ware | 1010210 |
 | 20 | Mod-Ware | 1010211 |
-| 21 | Keine Warenzuordnung in den bekannten Registern (geprüft 26.12.2026) | 1010212 |
+| 21 | Existiert im aktuellen Spielstand nicht (Vollsuche in der assets.xml aus data33.rda, 26.12.2026) | 1010212 |
 | 22 | Mod-Ware | 1010213 |
 | 23 | Mod-Ware | 1010214 |
 | 24 | Mod-Ware | 1010215 |
@@ -79,27 +79,27 @@ Hinweis: 449 der 465 Einträge sind namentlich belegt. 8 weitere GUIDs wurden am
 | 69 | Sanga-Rind | 114357 |
 | 70 | Mod-Ware | 114358 |
 | 71 | Mod-Ware | 114359 |
-| 72 | Keine Warenzuordnung in den bekannten Registern (geprüft 26.12.2026) | 114360 |
+| 72 | Existiert im aktuellen Spielstand nicht (Vollsuche in der assets.xml aus data33.rda, 26.12.2026) | 114360 |
 | 73 | Musicians' Court (Musikerhof) – Gebäude | 114361 |
 | 74 | Monastery (Kloster) – Gebäude | 114362 |
-| 75 | Keine Warenzuordnung in den bekannten Registern (geprüft 26.12.2026) | 114363 |
+| 75 | Existiert im aktuellen Spielstand nicht (Vollsuche in der assets.xml aus data33.rda, 26.12.2026) | 114363 |
 | 76 | Hibiskusblüten | 114364 |
 | 77 | Leinsamen | 114365 |
-| 78 | Keine Warenzuordnung in den bekannten Registern (geprüft 26.12.2026) | 114366 |
+| 78 | Existiert im aktuellen Spielstand nicht (Vollsuche in der assets.xml aus data33.rda, 26.12.2026) | 114366 |
 | 79 | Teff | 114367 |
 | 80 | Mod-Ware | 114368 |
 | 81 | Mod-Ware | 114369 |
 | 82 | Mod-Ware | 114370 |
 | 83 | Mod-Ware | 114371 |
-| 84 | Keine Warenzuordnung in den bekannten Registern (geprüft 26.12.2026) | 114372 |
+| 84 | Existiert im aktuellen Spielstand nicht (Vollsuche in der assets.xml aus data33.rda, 26.12.2026) | 114372 |
 | 85 | Quest-Objekt „ArcticQ102_Ruins01“ (verlassenes Expeditionslager, Arktis) – keine Ware. Icon: icon_abandoned_camp.png | 114373 |
-| 86 | Keine Warenzuordnung in den bekannten Registern (geprüft 26.12.2026) | 114374 |
+| 86 | Existiert im aktuellen Spielstand nicht (Vollsuche in der assets.xml aus data33.rda, 26.12.2026) | 114374 |
 | 87 | Quest-Sammelobjekt „ArcticQ102_CrateWithLogbook“ (Kiste mit Logbuch, Arktis) – keine Ware. Icon: icon_cairn.png | 114375 |
 | 88 | Quest-Item „Sir John's Logbook“ (Arktis) – keine Handelsware. Icon: icon_sir_john_logbook.png | 114376 |
 | 89 | Wildtier „narwhal“ (Narwal, Arktis) – keine Ware | 114377 |
 | 90 | Quest „ArcticQ202A_FightingTheCold“ (Arktis) – keine Ware | 114378 |
-| 91 | Keine Warenzuordnung in den bekannten Registern (geprüft 26.12.2026) | 114379 |
-| 92 | Keine Warenzuordnung in den bekannten Registern (geprüft 26.12.2026) | 114380 |
+| 91 | Existiert im aktuellen Spielstand nicht (Vollsuche in der assets.xml aus data33.rda, 26.12.2026) | 114379 |
+| 92 | Existiert im aktuellen Spielstand nicht (Vollsuche in der assets.xml aus data33.rda, 26.12.2026) | 114380 |
 | 93 | Rote Schlauchpflanze – Botanica | 114381 |
 | 94 | Text-Asset „ArcticQ103 SirJohnLogbook“ (Arktis) – keine Ware | 114382 |
 | 95 | Espeletia – Botanica | 114383 |
