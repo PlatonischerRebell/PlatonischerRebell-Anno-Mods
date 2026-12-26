@@ -74,17 +74,17 @@ GUID-Bereich der Mod: eigene GUID 2104701801. Stand: 26.12.2026.
 | 66 | Mod-Ware | 1010259 |
 | 67 | Historische Berichte | 103693031 |
 | 68 | Mod-Ware | 114356 |
-| 69 | (Name im Spiel prüfen) | 114357 |
+| 69 | Sanga-Rind | 114357 |
 | 70 | Mod-Ware | 114358 |
 | 71 | Mod-Ware | 114359 |
 | 72 | (Name im Spiel prüfen) | 114360 |
 | 73 | (Name im Spiel prüfen) | 114361 |
 | 74 | (Name im Spiel prüfen) | 114362 |
 | 75 | (Name im Spiel prüfen) | 114363 |
-| 76 | (Name im Spiel prüfen) | 114364 |
-| 77 | (Name im Spiel prüfen) | 114365 |
+| 76 | Hibiskusblüten | 114364 |
+| 77 | Leinsamen | 114365 |
 | 78 | (Name im Spiel prüfen) | 114366 |
-| 79 | (Name im Spiel prüfen) | 114367 |
+| 79 | Teff | 114367 |
 | 80 | Mod-Ware | 114368 |
 | 81 | Mod-Ware | 114369 |
 | 82 | Mod-Ware | 114370 |
@@ -107,7 +107,7 @@ GUID-Bereich der Mod: eigene GUID 2104701801. Stand: 26.12.2026.
 | 99 | (Name im Spiel prüfen) | 114387 |
 | 100 | (Name im Spiel prüfen) | 114388 |
 | 101 | (Name im Spiel prüfen) | 114389 |
-| 102 | (Name im Spiel prüfen) | 114390 |
+| 102 | Hibiskustee | 114390 |
 | 103 | Mod-Ware | 114391 |
 | 104 | Teppiche | 114404 |
 | 105 | Mod-Ware | 114410 |
@@ -115,20 +115,20 @@ GUID-Bereich der Mod: eigene GUID 2104701801. Stand: 26.12.2026.
 | 107 | Mod-Ware | 117701 |
 | 108 | Mod-Ware | 117702 |
 | 109 | Mod-Ware | 120008 |
-| 110 | (Name im Spiel prüfen) | 120014 |
-| 111 | (Name im Spiel prüfen) | 120016 |
-| 112 | (Name im Spiel prüfen) | 120030 |
-| 113 | (Name im Spiel prüfen) | 120031 |
+| 110 | Trauben | 120014 |
+| 111 | Champagner | 120016 |
+| 112 | Brillen | 120030 |
+| 113 | Kaffeebohnen | 120031 |
 | 114 | Mod-Ware | 120032 |
 | 115 | Mod-Ware | 120033 |
-| 116 | (Name im Spiel prüfen) | 120034 |
-| 117 | (Name im Spiel prüfen) | 120035 |
-| 118 | (Name im Spiel prüfen) | 120036 |
-| 119 | (Name im Spiel prüfen) | 120037 |
-| 120 | (Name im Spiel prüfen) | 120041 |
-| 121 | (Name im Spiel prüfen) | 120042 |
-| 122 | (Name im Spiel prüfen) | 120043 |
-| 123 | (Name im Spiel prüfen) | 120044 |
+| 116 | Mais | 120034 |
+| 117 | Tortillas | 120035 |
+| 118 | Alpakawolle | 120036 |
+| 119 | Melonenhüte (Bowlerhüte) | 120037 |
+| 120 | Kochbananen | 120041 |
+| 121 | Fischöl | 120042 |
+| 122 | Ponchos | 120043 |
+| 123 | Filz | 120044 |
 | 124 | Mod-Ware | 133093 |
 | 125 | Mod-Ware | 133097 |
 | 126 | Mod-Ware | 133181 |
