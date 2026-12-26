@@ -10,6 +10,7 @@ Eigener GUID-Bereich: 2104701000–2104701999.
 - Eigene Spezialistin für die Handelskammer (GUID 2104701801), bei Eli Bleakworth für 1.969 Münzen
 - Produktivität +18 %, Gefahren und Kosten je −18, +9 Einwohner, 465 Produkte inkl. Mod-Waren
 - 6 iMYA-Regler, Texte in 11 Sprachen
+- Alle 465 Produkte einzeln: [Tante-Emma-Produkte.md](Tante-Emma-Produkte.md)
 - mod.io: https://mod.io/g/anno-1800/m/tante-emma-alte-welt
 - GitHub: https://github.com/PlatonischerRebell/Tante-Emma-Alte-Welt
 - Banner- und Titelbild: mit KI erstellt
