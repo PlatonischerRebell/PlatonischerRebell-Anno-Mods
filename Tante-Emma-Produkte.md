@@ -4,7 +4,7 @@ Die vollständige Produktliste der Spezialistin **Tante Emma (Alte Welt)**, Vers
 Sie wirkt in der Handelskammer auf alle 465 Produkte unten, inklusive Mod-Waren.
 GUID-Bereich der Mod: eigene GUID 2104701801. Stand: 26.12.2026.
 
-Hinweis: 449 der 465 Einträge sind namentlich belegt. Bei 16 GUIDs (1010212, 114360, 114363, 114366, 114372–114380, 114382, 114384, 114386) fand sich in den bekannten Registern (Mathew3000-Verzeichnis, Nexus-Warenliste, Botanica-Liste, Schwubbe) keine Warenzuordnung.
+Hinweis: 449 der 465 Einträge sind namentlich belegt. 8 weitere GUIDs wurden am 26.12.2026 in Peters eigener assets.xml (data33.rda) aufgelöst: Es sind Arktis-Quest-Objekte, ein Wildtier, Quests, ein Text und eine Insel, keine Waren. Offen bleiben 8 GUIDs (1010212, 114360, 114363, 114366, 114372, 114374, 114379, 114380), die in der data33-assets.xml nicht als Asset definiert sind.
 
 | Nr. | Produkt | GUID |
 |---|---|---|
@@ -92,20 +92,20 @@ Hinweis: 449 der 465 Einträge sind namentlich belegt. Bei 16 GUIDs (1010212, 11
 | 82 | Mod-Ware | 114370 |
 | 83 | Mod-Ware | 114371 |
 | 84 | Keine Warenzuordnung in den bekannten Registern (geprüft 26.12.2026) | 114372 |
-| 85 | Keine Warenzuordnung in den bekannten Registern (geprüft 26.12.2026) | 114373 |
+| 85 | Quest-Objekt „ArcticQ102_Ruins01“ (verlassenes Expeditionslager, Arktis) – keine Ware. Icon: icon_abandoned_camp.png | 114373 |
 | 86 | Keine Warenzuordnung in den bekannten Registern (geprüft 26.12.2026) | 114374 |
-| 87 | Keine Warenzuordnung in den bekannten Registern (geprüft 26.12.2026) | 114375 |
-| 88 | Keine Warenzuordnung in den bekannten Registern (geprüft 26.12.2026) | 114376 |
-| 89 | Keine Warenzuordnung in den bekannten Registern (geprüft 26.12.2026) | 114377 |
-| 90 | Keine Warenzuordnung in den bekannten Registern (geprüft 26.12.2026) | 114378 |
+| 87 | Quest-Sammelobjekt „ArcticQ102_CrateWithLogbook“ (Kiste mit Logbuch, Arktis) – keine Ware. Icon: icon_cairn.png | 114375 |
+| 88 | Quest-Item „Sir John's Logbook“ (Arktis) – keine Handelsware. Icon: icon_sir_john_logbook.png | 114376 |
+| 89 | Wildtier „narwhal“ (Narwal, Arktis) – keine Ware | 114377 |
+| 90 | Quest „ArcticQ202A_FightingTheCold“ (Arktis) – keine Ware | 114378 |
 | 91 | Keine Warenzuordnung in den bekannten Registern (geprüft 26.12.2026) | 114379 |
 | 92 | Keine Warenzuordnung in den bekannten Registern (geprüft 26.12.2026) | 114380 |
 | 93 | Rote Schlauchpflanze – Botanica | 114381 |
-| 94 | Keine Warenzuordnung in den bekannten Registern (geprüft 26.12.2026) | 114382 |
+| 94 | Text-Asset „ArcticQ103 SirJohnLogbook“ (Arktis) – keine Ware | 114382 |
 | 95 | Espeletia – Botanica | 114383 |
-| 96 | Keine Warenzuordnung in den bekannten Registern (geprüft 26.12.2026) | 114384 |
+| 96 | Insel-Asset „Arctic_PlayerStartIsland“ (Arktis-Startinsel) – keine Ware | 114384 |
 | 97 | Riesenbromelie – Botanica | 114385 |
-| 98 | Keine Warenzuordnung in den bekannten Registern (geprüft 26.12.2026) | 114386 |
+| 98 | Quest „ArcticQ102C_SirJohnsLastBase“ (Arktis) – keine Ware | 114386 |
 | 99 | Sternjasmin – Botanica | 114387 |
 | 100 | Champaka – Botanica | 114388 |
 | 101 | Indisches Basilikum (Tulsi) – Botanica | 114389 |
