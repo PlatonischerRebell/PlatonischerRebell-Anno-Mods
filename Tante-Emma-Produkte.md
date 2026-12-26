@@ -8,89 +8,89 @@ Hinweis: 449 der 465 Einträge sind namentlich belegt. 8 weitere GUIDs wurden am
 
 | Nr. | Produkt | GUID |
 |---|---|---|
-| 1 | Mod-Ware | 1010192 |
-| 2 | Mod-Ware | 1010193 |
-| 3 | Hopfen | 1010194 |
-| 4 | Mod-Ware | 1010195 |
-| 5 | Mod-Ware | 1010196 |
-| 6 | Mod-Ware | 1010197 |
-| 7 | Paprika | 1010198 |
-| 8 | Mod-Ware | 1010199 |
-| 9 | Mod-Ware | 1010200 |
-| 10 | Mod-Ware | 1010201 |
-| 11 | Mod-Ware | 1010202 |
-| 12 | Mod-Ware | 1010203 |
-| 13 | Mod-Ware | 1010204 |
-| 14 | Mod-Ware | 1010205 |
-| 15 | Mod-Ware | 1010206 |
-| 16 | Mod-Ware | 1010207 |
-| 17 | Mod-Ware | 1010208 |
-| 18 | Mod-Ware | 1010209 |
-| 19 | Mod-Ware | 1010210 |
-| 20 | Mod-Ware | 1010211 |
+| 1 | Mod-Ware | 1010192 | data/ui/2kimages/main/3dicons/icon_cereals_2.png |
+| 2 | Mod-Ware | 1010193 | data/ui/2kimages/main/3dicons/icon_meat_raw.png |
+| 3 | Hopfen | 1010194 | data/ui/2kimages/main/3dicons/icon_hops.png |
+| 4 | Mod-Ware | 1010195 | data/ui/2kimages/main/3dicons/icon_potatoes.png |
+| 5 | Mod-Ware | 1010196 | data/ui/2kimages/main/3dicons/icon_wooden_planks.png |
+| 6 | Mod-Ware | 1010197 | data/ui/2kimages/main/3dicons/icon_wool.png |
+| 7 | Paprika | 1010198 | data/ui/2kimages/main/3dicons/icon_pepper.png |
+| 8 | Mod-Ware | 1010199 | data/ui/2kimages/main/3dicons/icon_pigs.png |
+| 9 | Mod-Ware | 1010200 | data/ui/2kimages/main/3dicons/icon_fish.png |
+| 10 | Mod-Ware | 1010201 | data/ui/2kimages/main/3dicons/icon_clay.png |
+| 11 | Mod-Ware | 1010202 | data/ui/2kimages/main/3dicons/icon_reinforced_concrete.png |
+| 12 | Mod-Ware | 1010203 | data/ui/2kimages/main/3dicons/icon_soap_2.png |
+| 13 | Mod-Ware | 1010204 | data/ui/2kimages/main/3dicons/icon_brass.png |
+| 14 | Mod-Ware | 1010205 | data/ui/2kimages/main/3dicons/icon_bricks.png |
+| 15 | Mod-Ware | 1010206 | data/ui/2kimages/main/3dicons/icon_sewing_machine.png |
+| 16 | Mod-Ware | 1010207 | data/ui/2kimages/main/3dicons/icon_glass_window_3.png |
+| 17 | Mod-Ware | 1010208 | data/ui/2kimages/main/3dicons/icon_light_bulb.png |
+| 18 | Mod-Ware | 1010209 | data/ui/2kimages/main/3dicons/icon_fur.png |
+| 19 | Mod-Ware | 1010210 | data/ui/2kimages/main/3dicons/icon_sail.png |
+| 20 | Mod-Ware | 1010211 | data/ui/2kimages/main/3dicons/icon_chassis.png |
 | 21 | Existiert im aktuellen Spielstand nicht (Vollsuche in der assets.xml aus data33.rda, 26.12.2026) | 1010212 |
-| 22 | Mod-Ware | 1010213 |
-| 23 | Mod-Ware | 1010214 |
-| 24 | Mod-Ware | 1010215 |
-| 25 | Schnaps | 1010216 |
-| 26 | Mod-Ware | 1010217 |
-| 27 | Mod-Ware | 1010218 |
-| 28 | Mod-Ware | 1010219 |
-| 29 | Kanonen | 1010221 |
-| 30 | Mod-Ware | 1010222 |
-| 31 | Mod-Ware | 1010223 |
-| 32 | Motoren | 1010224 |
-| 33 | Mod-Ware | 1010225 |
-| 34 | Mod-Ware | 1010226 |
-| 35 | Mod-Ware | 1010227 |
-| 36 | Mod-Ware | 1010228 |
-| 37 | Mod-Ware | 1010229 |
-| 38 | Mod-Ware | 1010230 |
-| 39 | Kalk | 1010231 |
-| 40 | Mod-Ware | 1010232 |
-| 41 | Mod-Ware | 1010233 |
-| 42 | Mod-Ware | 1010234 |
-| 43 | Mod-Ware | 1010235 |
-| 44 | Malz | 1010236 |
-| 45 | Arbeitskleidung | 1010237 |
-| 46 | Würste | 1010238 |
-| 47 | Mod-Ware | 1010239 |
-| 48 | Mod-Ware | 1010240 |
-| 49 | Mod-Ware | 1010241 |
-| 50 | Furniertes Holz | 1010242 |
-| 51 | Mod-Ware | 1010243 |
-| 52 | Hochräder | 1010245 |
-| 53 | Mod-Ware | 1010246 |
-| 54 | Mod-Ware | 1010247 |
-| 55 | Mod-Ware | 1010248 |
-| 56 | Mod-Ware | 1010249 |
-| 57 | Schmuck | 1010250 |
-| 58 | Mod-Ware | 1010251 |
-| 59 | Mod-Ware | 1010252 |
-| 60 | Mod-Ware | 1010253 |
-| 61 | Mod-Ware | 1010254 |
-| 62 | Mod-Ware | 1010255 |
-| 63 | Mod-Ware | 1010256 |
-| 64 | Mod-Ware | 1010257 |
-| 65 | Mod-Ware | 1010258 |
-| 66 | Mod-Ware | 1010259 |
+| 22 | Mod-Ware | 1010213 | data/ui/2kimages/main/3dicons/icon_bread.png |
+| 23 | Mod-Ware | 1010214 | data/ui/2kimages/main/3dicons/icon_beer.png |
+| 24 | Mod-Ware | 1010215 | data/ui/2kimages/main/3dicons/icon_goulash_01.png |
+| 25 | Schnaps | 1010216 | data/ui/2kimages/main/3dicons/icon_schnapps_4.png |
+| 26 | Mod-Ware | 1010217 | data/ui/2kimages/main/3dicons/icon_canned_goulash.png |
+| 27 | Mod-Ware | 1010218 | data/ui/2kimages/main/3dicons/icon_beams.png |
+| 28 | Mod-Ware | 1010219 | data/ui/2kimages/main/3dicons/icon_steel.png |
+| 29 | Kanonen | 1010221 | data/ui/2kimages/main/3dicons/icon_weapons.png |
+| 30 | Mod-Ware | 1010222 | data/ui/2kimages/main/3dicons/icon_dynamite.png |
+| 31 | Mod-Ware | 1010223 | data/ui/2kimages/main/3dicons/icon_advanced_weaponry.png |
+| 32 | Motoren | 1010224 | data/ui/2kimages/main/3dicons/icon_steam_machine.png |
+| 33 | Mod-Ware | 1010225 | data/ui/2kimages/main/3dicons/icon_steam_carriage.png |
+| 34 | Mod-Ware | 1010226 | data/ui/2kimages/main/3dicons/icon_coal.png |
+| 35 | Mod-Ware | 1010227 | data/ui/2kimages/main/3dicons/icon_iron.png |
+| 36 | Mod-Ware | 1010228 | data/ui/2kimages/main/3dicons/icon_quartz_sand.png |
+| 37 | Mod-Ware | 1010229 | data/ui/2kimages/main/3dicons/icon_tin_ore.png |
+| 38 | Mod-Ware | 1010230 | data/ui/2kimages/main/3dicons/icon_copper.png |
+| 39 | Kalk | 1010231 | data/ui/2kimages/main/3dicons/icon_cement.png |
+| 40 | Mod-Ware | 1010232 | data/ui/2kimages/main/3dicons/icon_niter.png |
+| 41 | Mod-Ware | 1010233 | data/ui/2kimages/main/3dicons/icon_gold_ore.png |
+| 42 | Mod-Ware | 1010234 | data/ui/2kimages/main/3dicons/icon_tallow.png |
+| 43 | Mod-Ware | 1010235 | data/ui/2kimages/main/3dicons/icon_flour.png |
+| 44 | Malz | 1010236 | data/ui/2kimages/main/3dicons/icon_malt.png |
+| 45 | Arbeitskleidung | 1010237 | data/ui/2kimages/main/3dicons/icon_working_cloth.png |
+| 46 | Würste | 1010238 | data/ui/2kimages/main/3dicons/icon_meat_sausage.png |
+| 47 | Mod-Ware | 1010239 | data/ui/2kimages/main/3dicons/icon_salt.png |
+| 48 | Mod-Ware | 1010240 | data/ui/2kimages/main/3dicons/icon_cotton_fur.png |
+| 49 | Mod-Ware | 1010241 | data/ui/2kimages/main/3dicons/icon_glass.png |
+| 50 | Furniertes Holz | 1010242 | data/ui/2kimages/main/3dicons/icon_inlay.png |
+| 51 | Mod-Ware | 1010243 | data/ui/2kimages/main/3dicons/icon_carbon_filament.png |
+| 52 | Hochräder | 1010245 | data/ui/2kimages/main/3dicons/icon_high_wheeler.png |
+| 53 | Mod-Ware | 1010246 | data/ui/2kimages/main/3dicons/icon_pocket_watch.png |
+| 54 | Mod-Ware | 1010247 | data/ui/2kimages/main/3dicons/icon_fur_coats.png |
+| 55 | Mod-Ware | 1010248 | data/ui/2kimages/main/3dicons/icon_phonographs.png |
+| 56 | Mod-Ware | 1010249 | data/ui/2kimages/main/3dicons/icon_gold.png |
+| 57 | Schmuck | 1010250 | data/ui/2kimages/main/3dicons/icon_jewelry.png |
+| 58 | Mod-Ware | 1010251 | data/ui/2kimages/main/3dicons/icon_cane_sugar_1.png |
+| 59 | Mod-Ware | 1010252 | data/ui/2kimages/main/3dicons/icon_tobacco.png |
+| 60 | Mod-Ware | 1010253 | data/ui/2kimages/main/3dicons/icon_cotton.png |
+| 61 | Mod-Ware | 1010254 | data/ui/2kimages/main/3dicons/icon_cocoa.png |
+| 62 | Mod-Ware | 1010255 | data/ui/2kimages/main/3dicons/icon_caoutchouc.png |
+| 63 | Mod-Ware | 1010256 | data/ui/2kimages/main/3dicons/icon_pearls.png |
+| 64 | Mod-Ware | 1010257 | data/ui/2kimages/main/3dicons/icon_rum_barrel.png |
+| 65 | Mod-Ware | 1010258 | data/ui/2kimages/main/3dicons/icon_chocolate.png |
+| 66 | Mod-Ware | 1010259 | data/ui/2kimages/main/3dicons/icon_cigars.png |
 | 67 | Historische Berichte | 103693031 |
-| 68 | Mod-Ware | 114356 |
-| 69 | Sanga-Rind | 114357 |
-| 70 | Mod-Ware | 114358 |
-| 71 | Mod-Ware | 114359 |
+| 68 | Mod-Ware | 114356 | data/ui/2kimages/main/3dicons/goods_africa/icon_wansa_wood.png |
+| 69 | Sanga-Rind | 114357 | data/ui/2kimages/main/3dicons/goods_africa/icon_watusi.png |
+| 70 | Mod-Ware | 114358 | data/ui/2kimages/main/3dicons/goods_africa/icon_salt.png |
+| 71 | Mod-Ware | 114359 | data/ui/2kimages/main/3dicons/goods_africa/icon_dried_meat.png |
 | 72 | Existiert im aktuellen Spielstand nicht (Vollsuche in der assets.xml aus data33.rda, 26.12.2026) | 114360 |
-| 73 | Musicians' Court (Musikerhof) – Gebäude | 114361 |
-| 74 | Monastery (Kloster) – Gebäude | 114362 |
+| 73 | Musicians' Court (Musikerhof) – Gebäude | 114361 | data/ui/2kimages/main/3dicons/icon_music_plaza.png |
+| 74 | Monastery (Kloster) – Gebäude | 114362 | data/ui/2kimages/main/3dicons/icon_monastery.png |
 | 75 | Existiert im aktuellen Spielstand nicht (Vollsuche in der assets.xml aus data33.rda, 26.12.2026) | 114363 |
-| 76 | Hibiskusblüten | 114364 |
-| 77 | Leinsamen | 114365 |
+| 76 | Hibiskusblüten | 114364 | data/ui/2kimages/main/3dicons/goods_africa/icon_hibiscus_farm.png |
+| 77 | Leinsamen | 114365 | data/ui/2kimages/main/3dicons/goods_africa/icon_linen_farm.png |
 | 78 | Existiert im aktuellen Spielstand nicht (Vollsuche in der assets.xml aus data33.rda, 26.12.2026) | 114366 |
-| 79 | Teff | 114367 |
-| 80 | Mod-Ware | 114368 |
-| 81 | Mod-Ware | 114369 |
-| 82 | Mod-Ware | 114370 |
-| 83 | Mod-Ware | 114371 |
+| 79 | Teff | 114367 | data/ui/2kimages/main/3dicons/goods_africa/icon_teff_grass.png |
+| 80 | Mod-Ware | 114368 | data/ui/2kimages/main/3dicons/goods_africa/icon_indigo.png |
+| 81 | Mod-Ware | 114369 | data/ui/2kimages/main/3dicons/goods_africa/icon_spices.png |
+| 82 | Mod-Ware | 114370 | data/ui/2kimages/main/3dicons/goods_africa/icon_beeswax.png |
+| 83 | Mod-Ware | 114371 | data/ui/2kimages/main/3dicons/goods_africa/icon_goat_milk.png |
 | 84 | Existiert im aktuellen Spielstand nicht (Vollsuche in der assets.xml aus data33.rda, 26.12.2026) | 114372 |
 | 85 | Quest-Objekt „ArcticQ102_Ruins01“ (verlassenes Expeditionslager, Arktis) – keine Ware. Icon: icon_abandoned_camp.png | 114373 |
 | 86 | Existiert im aktuellen Spielstand nicht (Vollsuche in der assets.xml aus data33.rda, 26.12.2026) | 114374 |
@@ -109,38 +109,38 @@ Hinweis: 449 der 465 Einträge sind namentlich belegt. 8 weitere GUIDs wurden am
 | 99 | Sternjasmin – Botanica | 114387 |
 | 100 | Champaka – Botanica | 114388 |
 | 101 | Indisches Basilikum (Tulsi) – Botanica | 114389 |
-| 102 | Hibiskustee | 114390 |
-| 103 | Mod-Ware | 114391 |
-| 104 | Teppiche | 114404 |
-| 105 | Mod-Ware | 114410 |
-| 106 | Mod-Ware | 114414 |
-| 107 | Mod-Ware | 117701 |
-| 108 | Mod-Ware | 117702 |
-| 109 | Mod-Ware | 120008 |
-| 110 | Trauben | 120014 |
-| 111 | Champagner | 120016 |
-| 112 | Brillen | 120030 |
-| 113 | Kaffeebohnen | 120031 |
-| 114 | Mod-Ware | 120032 |
-| 115 | Mod-Ware | 120033 |
-| 116 | Mais | 120034 |
-| 117 | Tortillas | 120035 |
-| 118 | Alpakawolle | 120036 |
-| 119 | Melonenhüte (Bowlerhüte) | 120037 |
-| 120 | Kochbananen | 120041 |
-| 121 | Fischöl | 120042 |
-| 122 | Ponchos | 120043 |
-| 123 | Filz | 120044 |
-| 124 | Mod-Ware | 133093 |
-| 125 | Mod-Ware | 133097 |
-| 126 | Mod-Ware | 133181 |
-| 127 | Mod-Ware | 133532 |
+| 102 | Hibiskustee | 114390 | data/ui/2kimages/main/3dicons/goods_africa/icon_hibiscus_tea.png |
+| 103 | Mod-Ware | 114391 | data/ui/2kimages/main/3dicons/goods_africa/icon_linen_fabric.png |
+| 104 | Teppiche | 114404 | data/ui/2kimages/main/3dicons/goods_africa/icon_tapestries.png |
+| 105 | Mod-Ware | 114410 | data/ui/2kimages/main/3dicons/goods_africa/icon_wat_stew.png |
+| 106 | Mod-Ware | 114414 | data/ui/2kimages/main/3dicons/goods_africa/icon_tobacco_pipes.png |
+| 107 | Mod-Ware | 117701 | data/ui/2kimages/main/3dicons/goods_africa/icon_candles.png |
+| 108 | Mod-Ware | 117702 | data/ui/2kimages/main/3dicons/goods_africa/icon_paper.png |
+| 109 | Mod-Ware | 120008 | data/ui/2kimages/main/3dicons/icon_wood_log.png |
+| 110 | Trauben | 120014 | data/ui/2kimages/main/3dicons/icon_grapes.png |
+| 111 | Champagner | 120016 | data/ui/2kimages/main/3dicons/icon_champagne.png |
+| 112 | Brillen | 120030 | data/ui/2kimages/main/3dicons/icon_glasses.png |
+| 113 | Kaffeebohnen | 120031 | data/ui/2kimages/main/3dicons/icon_coffee_beans.png |
+| 114 | Mod-Ware | 120032 | data/ui/2kimages/main/3dicons/icon_coffe_cup.png |
+| 115 | Mod-Ware | 120033 | data/ui/2kimages/main/3dicons/icon_fried_bananas.png |
+| 116 | Mais | 120034 | data/ui/2kimages/main/3dicons/icon_corn.png |
+| 117 | Tortillas | 120035 | data/ui/2kimages/main/3dicons/icon_burrito.png |
+| 118 | Alpakawolle | 120036 | data/ui/2kimages/main/3dicons/icon_alpaca_wool.png |
+| 119 | Melonenhüte (Bowlerhüte) | 120037 | data/ui/2kimages/main/3dicons/icon_bowler_hat.png |
+| 120 | Kochbananen | 120041 | data/ui/2kimages/main/3dicons/icon_banana.png |
+| 121 | Fischöl | 120042 | data/ui/2kimages/main/3dicons/icon_fishoil.png |
+| 122 | Ponchos | 120043 | data/ui/2kimages/main/3dicons/icon_poncho.png |
+| 123 | Filz | 120044 | data/ui/2kimages/main/3dicons/icon_felt.png |
+| 124 | Mod-Ware | 133093 | data/ui/2kimages/main/3dicons/icon_cinamon.png |
+| 125 | Mod-Ware | 133097 | data/ui/2kimages/main/3dicons/icon_citrus.png |
+| 126 | Mod-Ware | 133181 | data/ui/2kimages/main/3dicons/icon_shampoo.png |
+| 127 | Mod-Ware | 133532 | data/ui/2kimages/main/3dicons/icon_souvenir.png |
 | 128 | Koks | 1337505241 |
-| 129 | Mod-Ware | 134616 |
-| 130 | Mod-Ware | 135129 |
-| 131 | Mod-Ware | 135150 |
-| 132 | Mod-Ware | 135229 |
-| 133 | Mod-Ware | 135230 |
+| 129 | Mod-Ware | 134616 | data/ui/2kimages/main/3dicons/icon_cellulose.png |
+| 130 | Mod-Ware | 135129 | data/ui/2kimages/main/3dicons/goods_highlife/icon_lacquer.png |
+| 131 | Mod-Ware | 135150 | data/ui/2kimages/main/3dicons/goods_highlife/icon_celluloid.png |
+| 132 | Mod-Ware | 135229 | data/ui/2kimages/main/3dicons/goods_highlife/icon_cookie.png |
+| 133 | Mod-Ware | 135230 | data/ui/2kimages/main/3dicons/goods_highlife/icon_typewriter.png |
 | 134 | Palmenholz | 1400201040 |
 | 135 | Gewürztee | 1400201044 |
 | 136 | Pistazienfrüchte | 1400201047 |
