@@ -8,11 +8,11 @@ GUID-Bereich der Mod: eigene GUID 2104701801. Stand: 26.12.2026.
 |---|---|---|
 | 1 | Mod-Ware | 1010192 |
 | 2 | Mod-Ware | 1010193 |
-| 3 | (Name im Spiel prüfen) | 1010194 |
+| 3 | Hopfen | 1010194 |
 | 4 | Mod-Ware | 1010195 |
 | 5 | Mod-Ware | 1010196 |
 | 6 | Mod-Ware | 1010197 |
-| 7 | (Name im Spiel prüfen) | 1010198 |
+| 7 | Paprika | 1010198 |
 | 8 | Mod-Ware | 1010199 |
 | 9 | Mod-Ware | 1010200 |
 | 10 | Mod-Ware | 1010201 |
@@ -30,7 +30,7 @@ GUID-Bereich der Mod: eigene GUID 2104701801. Stand: 26.12.2026.
 | 22 | Mod-Ware | 1010213 |
 | 23 | Mod-Ware | 1010214 |
 | 24 | Mod-Ware | 1010215 |
-| 25 | (Name im Spiel prüfen) | 1010216 |
+| 25 | Schnaps | 1010216 |
 | 26 | Mod-Ware | 1010217 |
 | 27 | Mod-Ware | 1010218 |
 | 28 | Mod-Ware | 1010219 |
@@ -49,20 +49,20 @@ GUID-Bereich der Mod: eigene GUID 2104701801. Stand: 26.12.2026.
 | 41 | Mod-Ware | 1010233 |
 | 42 | Mod-Ware | 1010234 |
 | 43 | Mod-Ware | 1010235 |
-| 44 | (Name im Spiel prüfen) | 1010236 |
-| 45 | (Name im Spiel prüfen) | 1010237 |
-| 46 | (Name im Spiel prüfen) | 1010238 |
+| 44 | Malz | 1010236 |
+| 45 | Arbeitskleidung | 1010237 |
+| 46 | Würste | 1010238 |
 | 47 | Mod-Ware | 1010239 |
 | 48 | Mod-Ware | 1010240 |
 | 49 | Mod-Ware | 1010241 |
 | 50 | Furniertes Holz | 1010242 |
 | 51 | Mod-Ware | 1010243 |
-| 52 | (Name im Spiel prüfen) | 1010245 |
+| 52 | Hochräder | 1010245 |
 | 53 | Mod-Ware | 1010246 |
 | 54 | Mod-Ware | 1010247 |
 | 55 | Mod-Ware | 1010248 |
 | 56 | Mod-Ware | 1010249 |
-| 57 | (Name im Spiel prüfen) | 1010250 |
+| 57 | Schmuck | 1010250 |
 | 58 | Mod-Ware | 1010251 |
 | 59 | Mod-Ware | 1010252 |
 | 60 | Mod-Ware | 1010253 |
