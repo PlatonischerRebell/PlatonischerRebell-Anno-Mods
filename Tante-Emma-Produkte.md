@@ -78,8 +78,8 @@ GUID-Bereich der Mod: eigene GUID 2104701801. Stand: 26.12.2026.
 | 70 | Mod-Ware | 114358 |
 | 71 | Mod-Ware | 114359 |
 | 72 | (Name im Spiel prüfen) | 114360 |
-| 73 | (Name im Spiel prüfen) | 114361 |
-| 74 | (Name im Spiel prüfen) | 114362 |
+| 73 | Musicians' Court (Musikerhof) – Gebäude | 114361 |
+| 74 | Monastery (Kloster) – Gebäude | 114362 |
 | 75 | (Name im Spiel prüfen) | 114363 |
 | 76 | Hibiskusblüten | 114364 |
 | 77 | Leinsamen | 114365 |
@@ -98,15 +98,15 @@ GUID-Bereich der Mod: eigene GUID 2104701801. Stand: 26.12.2026.
 | 90 | (Name im Spiel prüfen) | 114378 |
 | 91 | (Name im Spiel prüfen) | 114379 |
 | 92 | (Name im Spiel prüfen) | 114380 |
-| 93 | (Name im Spiel prüfen) | 114381 |
+| 93 | Rote Schlauchpflanze – Botanica | 114381 |
 | 94 | (Name im Spiel prüfen) | 114382 |
-| 95 | (Name im Spiel prüfen) | 114383 |
+| 95 | Espeletia – Botanica | 114383 |
 | 96 | (Name im Spiel prüfen) | 114384 |
-| 97 | (Name im Spiel prüfen) | 114385 |
+| 97 | Riesenbromelie – Botanica | 114385 |
 | 98 | (Name im Spiel prüfen) | 114386 |
-| 99 | (Name im Spiel prüfen) | 114387 |
-| 100 | (Name im Spiel prüfen) | 114388 |
-| 101 | (Name im Spiel prüfen) | 114389 |
+| 99 | Sternjasmin – Botanica | 114387 |
+| 100 | Champaka – Botanica | 114388 |
+| 101 | Indisches Basilikum (Tulsi) – Botanica | 114389 |
 | 102 | Hibiskustee | 114390 |
 | 103 | Mod-Ware | 114391 |
 | 104 | Teppiche | 114404 |
