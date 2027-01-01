@@ -1,8 +1,4 @@
-# PlatonischerRebell – Anno 1800 Mods & Werkzeuge
-
-Alle Mods und Werkzeuge von **PlatonischerRebell** an einem Ort.
-Markenlook: Marineblau, Antikgold, Weiß-Akzente, Anker-Motiv, PR-Monogramm.
-Eigener GUID-Bereich: 2104701000–2104701999.
+# PlatonischerRebell – Anno 1800 Mods
 
 ## Veröffentlichte Mods
 
@@ -33,22 +29,8 @@ Unsere Spezialistin für den Orient. Sie kümmert sich auch um die zusätzlichen
 - GitHub: https://github.com/PlatonischerRebell/Sayyida-Layla-Orient
 - mod.io: https://mod.io/g/anno-1800/m/sayyida-layla-orient
 
-## Mods in Vorbereitung / im Test
-- **Väterchen Frost – Arktis** (in Vorbereitung)
-- **Madame Soleil – Kap Trelawney** (in Vorbereitung)
-
-## Werkzeuge
-- **GUID-Manager** (Excel/VBA): verwaltet den GUID-Bereich 2104701000–2104701999
-- **Übersetzungs-Tools** (Excel/VBA): erzeugen die 11 Sprachdateien aus einer Übersicht
-- **Produktliste** (Excel): sammelt alle Zusatzprodukte aus den Spieldateien
-
-## Geplante Projekte
-- Tante Emma für weitere Regionen (Neue Welt, Arktis, Enbesa u. a.)
-- Deko-Set „Kleiner Leuchtturm“ (Gebäude aus dem Leuchtturm-Menü)
-- Großer Flaggenmod
-
 ## Kontakt
 - Website: https://platonischerrebell.com
 - E-Mail: platonischerrebell@outlook.com
 - Discord: https://discord.gg/yHheg3VU37
-- Twitch: https://www.twitch.tv/platonischerrebell
+- Linktree: https://linktr.ee/platonischerrebell
